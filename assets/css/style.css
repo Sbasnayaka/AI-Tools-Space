@@ -407,29 +407,71 @@ body::before {
 
 /* Footer */
 footer {
-    background: rgba(10, 10, 42, 0.9) !important;
+    background: rgba(10, 10, 42, 0.95) !important;
     border-top: 2px solid var(--neon-purple);
     margin-top: 5rem;
     padding: 3rem 0 !important;
     position: relative;
     z-index: 10;
+    box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.5);
 }
 
 footer h5 {
     font-family: 'Orbitron', sans-serif;
     color: var(--neon-blue);
     text-shadow: 0 0 10px var(--neon-blue);
+    font-weight: 700;
+}
+
+footer p {
+    color: var(--text-muted) !important;
+}
+
+footer .text-muted {
+    color: var(--text-muted) !important;
 }
 
 footer a {
-    color: var(--text-muted);
+    color: var(--text-muted) !important;
     transition: all 0.3s;
     text-decoration: none;
 }
 
 footer a:hover {
-    color: var(--neon-pink);
+    color: var(--neon-pink) !important;
     text-shadow: 0 0 10px var(--neon-pink);
+    transform: translateX(5px);
+}
+
+footer hr {
+    border-color: rgba(255, 105, 180, 0.3) !important;
+    margin: 2rem 0 !important;
+}
+
+footer .list-unstyled li {
+    margin-bottom: 0.5rem;
+}
+
+footer .fa-twitter,
+footer .fa-instagram,
+footer .fa-linkedin {
+    color: var(--text-muted) !important;
+    transition: all 0.3s;
+}
+
+footer .fa-twitter:hover {
+    color: #1DA1F2 !important;
+    text-shadow: 0 0 10px #1DA1F2;
+}
+
+footer .fa-instagram:hover {
+    color: #E4405F !important;
+    text-shadow: 0 0 10px #E4405F;
+}
+
+footer .fa-linkedin:hover {
+    color: #0077B5 !important;
+    text-shadow: 0 0 10px #0077B5;
 }
 
 /* Section Headings */

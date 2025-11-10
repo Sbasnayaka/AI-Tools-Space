@@ -640,6 +640,309 @@
           ]
         }
       }
+    },
+    {
+      "id": 21,
+      "name": "Google Gemini",
+      "categoryId": 1,
+      "url": "https://gemini.google.com",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": true,
+      "versions": {
+        "free": {
+          "description": "Google Gemini is a free AI assistant that helps with writing, research, and creative tasks. Powered by Google's advanced Gemini AI model.",
+          "features": [
+            "Free AI conversations",
+            "Writing assistance",
+            "Research and fact-checking",
+            "Code generation",
+            "Image analysis",
+            "Multi-language support"
+          ]
+        },
+        "paid": {
+          "description": "Gemini Advanced offers access to more powerful models and advanced features.",
+          "features": [
+            "Advanced Gemini Pro model",
+            "Longer context",
+            "Better reasoning",
+            "Priority access",
+            "Advanced coding capabilities"
+          ]
+        }
+      }
+    },
+    {
+      "id": 22,
+      "name": "QuillBot",
+      "categoryId": 1,
+      "url": "https://quillbot.com",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "QuillBot is a free paraphrasing and writing tool that helps improve your writing. Free version includes basic paraphrasing and grammar checking.",
+          "features": [
+            "Free paraphrasing",
+            "Grammar checker",
+            "Summarizer",
+            "Citation generator",
+            "Basic writing tools"
+          ]
+        },
+        "paid": {
+          "description": "QuillBot Premium offers unlimited paraphrasing, advanced features, and more writing tools.",
+          "features": [
+            "Unlimited paraphrasing",
+            "Advanced grammar checking",
+            "Plagiarism checker",
+            "Faster processing",
+            "More writing modes"
+          ]
+        }
+      }
+    },
+    {
+      "id": 23,
+      "name": "Leonardo.ai",
+      "categoryId": 2,
+      "url": "https://leonardo.ai",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Leonardo.ai is a free AI image generation tool with daily credits. Create stunning images from text prompts with various styles.",
+          "features": [
+            "Daily free credits",
+            "Text-to-image generation",
+            "Multiple AI models",
+            "Image editing",
+            "High-quality outputs"
+          ]
+        },
+        "paid": {
+          "description": "Leonardo.ai Pro offers more credits, faster generation, and commercial usage rights.",
+          "features": [
+            "More daily credits",
+            "Faster generation",
+            "Commercial license",
+            "Priority processing",
+            "Advanced features"
+          ]
+        }
+      }
+    },
+    {
+      "id": 24,
+      "name": "Remove.bg",
+      "categoryId": 2,
+      "url": "https://www.remove.bg",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Remove.bg is a free AI tool that removes backgrounds from images instantly. Free version includes basic background removal.",
+          "features": [
+            "Free background removal",
+            "Instant processing",
+            "High-quality results",
+            "No registration required",
+            "Works with photos and graphics"
+          ]
+        },
+        "paid": {
+          "description": "Remove.bg Pro offers HD downloads, batch processing, and API access.",
+          "features": [
+            "HD image downloads",
+            "Batch processing",
+            "API access",
+            "Commercial license",
+            "Priority support"
+          ]
+        }
+      }
+    },
+    {
+      "id": 25,
+      "name": "Replit",
+      "categoryId": 3,
+      "url": "https://replit.com",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Replit is a free online coding platform with AI assistance. Includes Replit AI chat for coding help and code generation.",
+          "features": [
+            "Free coding environment",
+            "AI code assistant",
+            "Multiple programming languages",
+            "Collaborative coding",
+            "Cloud hosting"
+          ]
+        },
+        "paid": {
+          "description": "Replit Pro offers more resources, private repositories, and advanced AI features.",
+          "features": [
+            "More compute resources",
+            "Private repositories",
+            "Advanced AI features",
+            "Priority support",
+            "Team collaboration"
+          ]
+        }
+      }
+    },
+    {
+      "id": 26,
+      "name": "Elicit",
+      "categoryId": 4,
+      "url": "https://elicit.org",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Elicit is a free AI research assistant that helps find and analyze research papers. Free tier includes limited queries.",
+          "features": [
+            "Research paper search",
+            "Automated summarization",
+            "Evidence extraction",
+            "Citation management",
+            "Research synthesis"
+          ]
+        },
+        "paid": {
+          "description": "Elicit Pro offers unlimited queries, advanced features, and team collaboration.",
+          "features": [
+            "Unlimited queries",
+            "Advanced search",
+            "Team workspace",
+            "Export options",
+            "Priority support"
+          ]
+        }
+      }
+    },
+    {
+      "id": 27,
+      "name": "Tome",
+      "categoryId": 5,
+      "url": "https://tome.app",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Tome is a free AI-powered presentation tool that creates interactive presentations from text. Free plan includes basic features.",
+          "features": [
+            "AI-generated presentations",
+            "Interactive pages",
+            "Easy editing",
+            "Share and collaborate",
+            "Beautiful templates"
+          ]
+        },
+        "paid": {
+          "description": "Tome Pro offers unlimited pages, advanced features, and team collaboration.",
+          "features": [
+            "Unlimited pages",
+            "Advanced customization",
+            "Team collaboration",
+            "Analytics",
+            "Priority support"
+          ]
+        }
+      }
+    },
+    {
+      "id": 28,
+      "name": "Mem.ai",
+      "categoryId": 6,
+      "url": "https://mem.ai",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Mem.ai is a free AI-powered note-taking app that organizes your notes automatically. Free plan includes basic features.",
+          "features": [
+            "AI-powered organization",
+            "Smart search",
+            "Note linking",
+            "Daily mems",
+            "Cross-platform sync"
+          ]
+        },
+        "paid": {
+          "description": "Mem.ai Pro offers advanced AI features, unlimited notes, and team collaboration.",
+          "features": [
+            "Advanced AI features",
+            "Unlimited notes",
+            "Team workspaces",
+            "API access",
+            "Priority support"
+          ]
+        }
+      }
+    },
+    {
+      "id": 29,
+      "name": "CapCut",
+      "categoryId": 7,
+      "url": "https://www.capcut.com",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": false,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "CapCut is a completely free video editing app with AI features. Includes AI-powered editing tools, auto-captions, and effects.",
+          "features": [
+            "Completely free",
+            "AI video editing",
+            "Auto-captions",
+            "Video effects",
+            "Music library",
+            "Easy sharing"
+          ]
+        }
+      }
+    },
+    {
+      "id": 30,
+      "name": "Synthesia",
+      "categoryId": 7,
+      "url": "https://www.synthesia.io",
+      "image": "",
+      "hasFreeVersion": false,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "paid": {
+          "description": "Synthesia is an AI video generation platform that creates videos from text. Offers free trial and pay-as-you-go pricing.",
+          "features": [
+            "AI avatars",
+            "Text-to-video",
+            "Multiple languages",
+            "Custom avatars",
+            "Video templates",
+            "Easy editing"
+          ]
+        }
+      }
     }
   ]
 }
