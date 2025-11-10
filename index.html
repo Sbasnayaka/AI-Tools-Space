@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tools Directory - Find Free AI Tools Easily</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="space-planet planet-1"></div>
+    <div class="space-planet planet-2"></div>
+    <div class="space-planet planet-3"></div>
+    <div class="space-rocket rocket-1">🚀</div>
+    <div class="space-rocket rocket-2">🚀</div>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-rocket me-2"></i>
+                <span>AI Tools Space</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tools.html">All Tools</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="categoriesDropdown" id="categoriesDropdownMenu">
+                            <!-- Categories will be loaded dynamically -->
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                </ul>
+                <form class="d-flex ms-3" action="search.html" method="GET">
+                    <input class="form-control me-2" type="search" name="query" placeholder="Search AI tools..." aria-label="Search" id="navSearch">
+                    <button class="btn btn-outline-primary" type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container mt-4">
+        <!-- Hero Section -->
+        <div class="hero text-center">
+            <div class="container">
+                <h1 class="display-4 fw-bold mb-4">SPACE</h1>
+                <h2 class="mb-4" style="font-size: 2rem; color: var(--text-muted);">LANDING PAGE</h2>
+                <p class="lead mb-5">Discover free AI-powered solutions to help with presentations, writing, research, coding, and more. Find the perfect tools for your student life!</p>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                    <a href="tools.html" class="btn btn-primary btn-lg px-5">Explore All Tools</a>
+                    <a href="#categories" class="btn btn-outline-primary btn-lg px-5">Browse Categories</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Featured Tools Section -->
+        <section class="mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2>Featured AI Tools</h2>
+                <a href="tools.html" class="btn btn-primary">View All</a>
+            </div>
+            
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="featuredTools">
+                <!-- Tools will be loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="mb-5" id="categories">
+            <h2 class="mb-4">Browse by Category</h2>
+            <div class="row g-4" id="categoriesList">
+                <!-- Categories will be loaded dynamically -->
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="card p-5 mb-5">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h3 style="color: var(--neon-blue);">Stay Updated with New AI Tools</h3>
+                    <p class="mb-lg-0" style="color: var(--text-muted);">Subscribe to our newsletter to get updates when we add new AI tools to our directory.</p>
+                </div>
+                <div class="col-lg-5">
+                    <form class="row g-2" onsubmit="handleNewsletter(event)">
+                        <div class="col-sm-8">
+                            <input type="email" class="form-control" placeholder="Your email address" required>
+                        </div>
+                        <div class="col-sm-4">
+                            <button type="submit" class="btn btn-primary w-100">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="bg-light py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="mb-3">AI Tools Space</h5>
+                    <p class="text-muted">Helping students find the right AI tools for their educational needs. Our mission is to simplify AI tool discovery for academic success.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none">Home</a></li>
+                        <li><a href="tools.html" class="text-decoration-none">All Tools</a></li>
+                        <li><a href="about.html" class="text-decoration-none">About</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3">Connect With Us</h5>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="text-dark"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-dark"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-dark"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0 text-muted">&copy; <span id="currentYear"></span> AI Tools Space. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Load data and render page
+        let toolsData = null;
+        let categoriesData = null;
+
+        async function loadData() {
+            try {
+                const response = await fetch('data/tools.json');
+                const data = await response.json();
+                toolsData = data.tools;
+                categoriesData = data.categories;
+                
+                renderFeaturedTools();
+                renderCategories();
+                renderCategoryDropdown();
+            } catch (error) {
+                console.error('Error loading data:', error);
+            }
+        }
+
+        function renderFeaturedTools() {
+            const container = document.getElementById('featuredTools');
+            const featured = toolsData.filter(tool => tool.featured).slice(0, 6);
+            
+            if (featured.length === 0) {
+                container.innerHTML = '<div class="col-12"><div class="alert alert-info">No featured tools found. Check back soon!</div></div>';
+                return;
+            }
+
+            container.innerHTML = featured.map(tool => {
+                const category = categoriesData.find(c => c.id === tool.categoryId);
+                const description = tool.versions?.free?.description || tool.versions?.paid?.description || 'No description available';
+                const shortDesc = description.substring(0, 100) + '...';
+                
+                return `
+                    <div class="col tool-item ${tool.hasFreeVersion ? 'free' : ''} ${tool.hasPaidVersion ? 'paid' : ''}">
+                        <div class="card tool-card h-100">
+                            ${tool.hasFreeVersion ? '<div class="tool-badge"><span class="badge bg-success">Free Version</span></div>' : ''}
+                            <div class="card-body">
+                                <h5 class="card-title"><strong>${tool.name}</strong></h5>
+                                <span class="badge bg-primary mb-2">${category ? category.name : 'Uncategorized'}</span>
+                                <p class="card-text">${shortDesc}</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <a href="tools.html?id=${tool.id}" class="btn btn-outline-primary">Learn More</a>
+                                    <a href="${tool.url}" target="_blank" class="btn btn-sm btn-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Visit Website" style="color: var(--neon-blue);">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderCategories() {
+            const container = document.getElementById('categoriesList');
+            
+            container.innerHTML = categoriesData.map(category => {
+                const toolCount = toolsData.filter(t => t.categoryId === category.id).length;
+                
+                return `
+                    <div class="col-md-6 col-lg-4">
+                        <a href="categories.html?id=${category.id}" class="text-decoration-none">
+                            <div class="card h-100 border-0">
+                                <div class="card-body d-flex align-items-center">
+                                    <div class="me-3 display-4">
+                                        <i class="fas fa-${category.icon}" style="color: var(--neon-blue);"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="card-title mb-1" style="color: var(--neon-blue);">${category.name}</h5>
+                                        <p class="card-text" style="color: var(--text-muted);">${toolCount} tool${toolCount !== 1 ? 's' : ''}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderCategoryDropdown() {
+            const container = document.getElementById('categoriesDropdownMenu');
+            container.innerHTML = categoriesData.map(category => 
+                `<li><a class="dropdown-item" href="categories.html?id=${category.id}">${category.name}</a></li>`
+            ).join('');
+        }
+
+        function handleNewsletter(event) {
+            event.preventDefault();
+            alert('Thank you for subscribing! We\'ll keep you updated with new AI tools.');
+        }
+
+        // Initialize tooltips
+        document.addEventListener('DOMContentLoaded', function() {
+            loadData();
+            var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+            var tooltipList = tooltipTriggerList.map(function(tooltipTriggerEl) {
+                return new bootstrap.Tooltip(tooltipTriggerEl);
+            });
+        });
+    </script>
+</body>
+</html>

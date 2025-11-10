@@ -1,0 +1,646 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Writing Assistants",
+      "description": "AI tools that help with writing and grammar",
+      "icon": "pencil-alt"
+    },
+    {
+      "id": 2,
+      "name": "Visual Design",
+      "description": "AI tools for creating images, graphics, and designs",
+      "icon": "paint-brush"
+    },
+    {
+      "id": 3,
+      "name": "Code Assistants",
+      "description": "AI programming helpers and code generators",
+      "icon": "code"
+    },
+    {
+      "id": 4,
+      "name": "Research Assistants",
+      "description": "AI tools that help with research and data analysis",
+      "icon": "search"
+    },
+    {
+      "id": 5,
+      "name": "Presentation Tools",
+      "description": "AI tools for creating and enhancing presentations",
+      "icon": "tv"
+    },
+    {
+      "id": 6,
+      "name": "Note Taking",
+      "description": "AI tools for taking and organizing notes",
+      "icon": "sticky-note"
+    },
+    {
+      "id": 7,
+      "name": "Audio & Video",
+      "description": "AI tools for editing and creating audio and video content",
+      "icon": "film"
+    }
+  ],
+  "tools": [
+    {
+      "id": 1,
+      "name": "ChatGPT",
+      "categoryId": 1,
+      "url": "https://chat.openai.com",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": true,
+      "versions": {
+        "free": {
+          "description": "ChatGPT is a powerful AI chatbot that can help with writing, research, coding, and more. The free version provides access to GPT-3.5 model with conversational AI capabilities.",
+          "features": [
+            "Natural language conversations",
+            "Writing assistance and editing",
+            "Code generation and debugging",
+            "Research and information gathering",
+            "Creative writing support"
+          ]
+        },
+        "paid": {
+          "description": "ChatGPT Plus offers access to GPT-4, faster responses, priority access, and advanced features.",
+          "features": [
+            "Access to GPT-4 model",
+            "Faster response times",
+            "Priority access during peak times",
+            "Advanced data analysis",
+            "Image generation capabilities"
+          ]
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Grammarly",
+      "categoryId": 1,
+      "url": "https://www.grammarly.com",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": true,
+      "versions": {
+        "free": {
+          "description": "Grammarly is an AI-powered writing assistant that helps improve grammar, spelling, and clarity. The free version provides basic grammar and spelling checks.",
+          "features": [
+            "Grammar and spelling checks",
+            "Basic punctuation corrections",
+            "Browser extension available",
+            "Works across multiple platforms",
+            "Real-time writing suggestions"
+          ]
+        },
+        "paid": {
+          "description": "Grammarly Premium offers advanced writing suggestions, style improvements, and plagiarism detection.",
+          "features": [
+            "Advanced grammar suggestions",
+            "Style and tone improvements",
+            "Plagiarism detector",
+            "Vocabulary enhancement",
+            "Writing clarity score"
+          ]
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Claude AI",
+      "categoryId": 1,
+      "url": "https://claude.ai",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": true,
+      "versions": {
+        "free": {
+          "description": "Claude is an AI assistant developed by Anthropic, designed to be helpful, harmless, and honest. Free tier includes access to Claude 3 Sonnet.",
+          "features": [
+            "Long context understanding",
+            "Writing and editing help",
+            "Code assistance",
+            "Analysis and summarization",
+            "Ethical AI principles"
+          ]
+        },
+        "paid": {
+          "description": "Claude Pro offers access to more powerful models, higher rate limits, and priority access.",
+          "features": [
+            "Access to Claude 3 Opus",
+            "Higher message limits",
+            "Priority access",
+            "Advanced capabilities",
+            "Faster responses"
+          ]
+        }
+      }
+    },
+    {
+      "id": 4,
+      "name": "Canva",
+      "categoryId": 2,
+      "url": "https://www.canva.com",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": true,
+      "versions": {
+        "free": {
+          "description": "Canva is a graphic design platform with AI-powered features. Free version includes access to templates, basic design tools, and AI Magic Design.",
+          "features": [
+            "Thousands of free templates",
+            "AI Magic Design tool",
+            "Basic photo editing",
+            "Text to image generation",
+            "Collaboration features"
+          ]
+        },
+        "paid": {
+          "description": "Canva Pro offers premium templates, brand kits, advanced AI features, and more storage.",
+          "features": [
+            "Premium templates and assets",
+            "Brand kit and brand colors",
+            "Background remover",
+            "Magic Resize",
+            "Unlimited storage"
+          ]
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "DALL-E 2",
+      "categoryId": 2,
+      "url": "https://openai.com/dall-e-2",
+      "image": "",
+      "hasFreeVersion": false,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "paid": {
+          "description": "DALL-E 2 is an AI system that can create realistic images and art from text descriptions. Pay-per-use pricing model.",
+          "features": [
+            "Text-to-image generation",
+            "Image editing and variations",
+            "High-quality outputs",
+            "Creative control",
+            "Commercial usage rights"
+          ]
+        }
+      }
+    },
+    {
+      "id": 6,
+      "name": "Midjourney",
+      "categoryId": 2,
+      "url": "https://www.midjourney.com",
+      "image": "",
+      "hasFreeVersion": false,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "paid": {
+          "description": "Midjourney is an AI art generator that creates stunning images from text prompts. Available through Discord.",
+          "features": [
+            "High-quality AI art generation",
+            "Multiple style options",
+            "Image upscaling",
+            "Creative variations",
+            "Active community"
+          ]
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "GitHub Copilot",
+      "categoryId": 3,
+      "url": "https://github.com/features/copilot",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": true,
+      "versions": {
+        "free": {
+          "description": "GitHub Copilot is an AI pair programmer that suggests code as you type. Free for students, teachers, and maintainers of popular open-source projects.",
+          "features": [
+            "Code autocomplete",
+            "Multi-language support",
+            "Context-aware suggestions",
+            "Integration with popular IDEs",
+            "Natural language to code"
+          ]
+        },
+        "paid": {
+          "description": "GitHub Copilot for individuals offers the same features with a monthly subscription.",
+          "features": [
+            "All free features",
+            "Priority support",
+            "Commercial use",
+            "Advanced AI models"
+          ]
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Codeium",
+      "categoryId": 3,
+      "url": "https://codeium.com",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Codeium is a free AI-powered code completion tool that works in your IDE. Offers unlimited free code completions.",
+          "features": [
+            "Unlimited free completions",
+            "Multi-language support",
+            "IDE integrations",
+            "Fast code suggestions",
+            "Privacy-focused"
+          ]
+        },
+        "paid": {
+          "description": "Codeium Pro offers advanced features and priority access.",
+          "features": [
+            "Advanced AI models",
+            "Priority processing",
+            "Team collaboration",
+            "Custom models"
+          ]
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "Perplexity AI",
+      "categoryId": 4,
+      "url": "https://www.perplexity.ai",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": true,
+      "versions": {
+        "free": {
+          "description": "Perplexity AI is an AI-powered search engine that provides accurate answers with citations. Free version includes access to Claude 3 Sonnet and GPT-4.",
+          "features": [
+            "AI-powered search",
+            "Source citations",
+            "Follow-up questions",
+            "Research assistance",
+            "Multiple AI models"
+          ]
+        },
+        "paid": {
+          "description": "Perplexity Pro offers access to more powerful models, unlimited file uploads, and API access.",
+          "features": [
+            "Access to advanced models",
+            "Unlimited file uploads",
+            "API access",
+            "Priority support",
+            "Advanced search capabilities"
+          ]
+        }
+      }
+    },
+    {
+      "id": 10,
+      "name": "Consensus",
+      "categoryId": 4,
+      "url": "https://consensus.app",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Consensus is an AI-powered research tool that finds and synthesizes insights from scientific papers. Free tier includes limited searches.",
+          "features": [
+            "Scientific paper search",
+            "Evidence-based answers",
+            "Citation support",
+            "Research synthesis",
+            "Academic focus"
+          ]
+        },
+        "paid": {
+          "description": "Consensus Premium offers unlimited searches, advanced filters, and more features.",
+          "features": [
+            "Unlimited searches",
+            "Advanced filters",
+            "Export capabilities",
+            "Priority support"
+          ]
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "Gamma",
+      "categoryId": 5,
+      "url": "https://gamma.app",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": true,
+      "versions": {
+        "free": {
+          "description": "Gamma is an AI-powered presentation tool that creates beautiful presentations, documents, and web pages from your ideas. Free tier includes basic features.",
+          "features": [
+            "AI-generated presentations",
+            "Beautiful templates",
+            "Easy editing",
+            "Export to PDF",
+            "Share and collaborate"
+          ]
+        },
+        "paid": {
+          "description": "Gamma Pro offers advanced customization, analytics, and branding options.",
+          "features": [
+            "Custom branding",
+            "Advanced analytics",
+            "More templates",
+            "Priority support",
+            "Team collaboration"
+          ]
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "Beautiful.ai",
+      "categoryId": 5,
+      "url": "https://www.beautiful.ai",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Beautiful.ai uses AI to automatically design your slides. Free plan includes limited slides per presentation.",
+          "features": [
+            "AI-powered slide design",
+            "Smart templates",
+            "Automatic formatting",
+            "Basic collaboration",
+            "Export options"
+          ]
+        },
+        "paid": {
+          "description": "Beautiful.ai Pro offers unlimited slides, advanced features, and team collaboration.",
+          "features": [
+            "Unlimited slides",
+            "Advanced animations",
+            "Team collaboration",
+            "Brand customization",
+            "Analytics"
+          ]
+        }
+      }
+    },
+    {
+      "id": 13,
+      "name": "Notion AI",
+      "categoryId": 6,
+      "url": "https://www.notion.so/product/ai",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": true,
+      "versions": {
+        "free": {
+          "description": "Notion is an all-in-one workspace with AI features. Free plan includes basic AI assistance with limited usage.",
+          "features": [
+            "AI writing assistance",
+            "Note organization",
+            "Task management",
+            "Database creation",
+            "Collaboration tools"
+          ]
+        },
+        "paid": {
+          "description": "Notion Plus offers unlimited AI usage, advanced features, and more storage.",
+          "features": [
+            "Unlimited AI requests",
+            "Advanced AI features",
+            "More storage",
+            "Version history",
+            "Priority support"
+          ]
+        }
+      }
+    },
+    {
+      "id": 14,
+      "name": "Obsidian",
+      "categoryId": 6,
+      "url": "https://obsidian.md",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": false,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Obsidian is a powerful knowledge base that works on top of a local folder of plain text Markdown files. Free and open-source with community plugins.",
+          "features": [
+            "Markdown-based notes",
+            "Graph view of connections",
+            "Community plugins",
+            "Local-first storage",
+            "Powerful linking system"
+          ]
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "Runway ML",
+      "categoryId": 7,
+      "url": "https://runwayml.com",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Runway ML is a creative suite with AI tools for video and image generation. Free tier includes limited credits.",
+          "features": [
+            "AI video generation",
+            "Image to video",
+            "Video editing tools",
+            "Text to video",
+            "Creative AI tools"
+          ]
+        },
+        "paid": {
+          "description": "Runway Pro offers more credits, advanced features, and commercial usage.",
+          "features": [
+            "More monthly credits",
+            "HD video export",
+            "Commercial license",
+            "Priority processing",
+            "Advanced features"
+          ]
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "Luma AI",
+      "categoryId": 7,
+      "url": "https://lumalabs.ai",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Luma AI creates 3D models from photos using AI. Free tier includes basic features.",
+          "features": [
+            "3D model generation",
+            "Photo to 3D conversion",
+            "Interactive 3D viewing",
+            "Share and embed",
+            "Basic rendering"
+          ]
+        },
+        "paid": {
+          "description": "Luma Pro offers advanced rendering, higher quality exports, and commercial use.",
+          "features": [
+            "High-quality exports",
+            "Advanced rendering",
+            "Commercial license",
+            "Priority processing",
+            "API access"
+          ]
+        }
+      }
+    },
+    {
+      "id": 17,
+      "name": "Jasper AI",
+      "categoryId": 1,
+      "url": "https://www.jasper.ai",
+      "image": "",
+      "hasFreeVersion": false,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "paid": {
+          "description": "Jasper is an AI writing assistant designed for marketing and content creation. Offers free trial.",
+          "features": [
+            "Long-form content writing",
+            "Marketing copy generation",
+            "Multiple templates",
+            "Brand voice training",
+            "SEO optimization"
+          ]
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "Copy.ai",
+      "categoryId": 1,
+      "url": "https://www.copy.ai",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Copy.ai is an AI writing tool for marketing copy and content. Free plan includes limited credits.",
+          "features": [
+            "Marketing copy generation",
+            "Blog post writing",
+            "Social media content",
+            "Email templates",
+            "Basic AI writing"
+          ]
+        },
+        "paid": {
+          "description": "Copy.ai Pro offers unlimited credits and advanced features.",
+          "features": [
+            "Unlimited credits",
+            "Advanced templates",
+            "Team collaboration",
+            "Priority support",
+            "API access"
+          ]
+        }
+      }
+    },
+    {
+      "id": 19,
+      "name": "Stable Diffusion",
+      "categoryId": 2,
+      "url": "https://stability.ai",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Stable Diffusion is an open-source AI image generation model. Can be used for free locally or through various free web interfaces.",
+          "features": [
+            "Text-to-image generation",
+            "Image-to-image",
+            "Open-source",
+            "Customizable",
+            "Community models"
+          ]
+        },
+        "paid": {
+          "description": "Stable Diffusion API offers cloud-based access with pay-per-use pricing.",
+          "features": [
+            "Cloud API access",
+            "Fast processing",
+            "No setup required",
+            "Commercial license",
+            "Scalable"
+          ]
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "Hugging Face",
+      "categoryId": 3,
+      "url": "https://huggingface.co",
+      "image": "",
+      "hasFreeVersion": true,
+      "hasPaidVersion": true,
+      "featured": false,
+      "versions": {
+        "free": {
+          "description": "Hugging Face provides access to thousands of free AI models and tools. Free tier includes access to many models.",
+          "features": [
+            "Access to AI models",
+            "Model hosting",
+            "Spaces for demos",
+            "Community resources",
+            "Open-source tools"
+          ]
+        },
+        "paid": {
+          "description": "Hugging Face Pro offers advanced features, more compute, and priority support.",
+          "features": [
+            "More compute resources",
+            "Private repositories",
+            "Advanced features",
+            "Priority support",
+            "Team collaboration"
+          ]
+        }
+      }
+    }
+  ]
+}
+

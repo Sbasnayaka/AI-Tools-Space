@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - AI Tools Directory</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="space-planet planet-1"></div>
+    <div class="space-planet planet-2"></div>
+    <div class="space-planet planet-3"></div>
+    <div class="space-rocket rocket-1">🚀</div>
+    <div class="space-rocket rocket-2">🚀</div>
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-rocket me-2"></i>
+                <span>AI Tools Space</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tools.html">All Tools</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="categoriesDropdown" id="categoriesDropdownMenu">
+                            <!-- Categories will be loaded dynamically -->
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                </ul>
+                <form class="d-flex ms-3" action="search.html" method="GET">
+                    <input class="form-control me-2" type="search" name="query" placeholder="Search AI tools..." aria-label="Search" id="navSearch" value="">
+                    <button class="btn btn-outline-primary" type="submit"><i class="fas fa-search"></i></button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container mt-4">
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Search Results</li>
+            </ol>
+        </nav>
+        
+        <h1 class="mb-4" id="searchTitle">Search Results</h1>
+        
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 mb-5" id="searchResults">
+            <!-- Search results will be loaded here -->
+        </div>
+
+        <div id="noResults" style="display: none;">
+            <div class="alert alert-info">
+                <i class="fas fa-info-circle me-2"></i> No results found. Try different keywords or <a href="categories.html" class="alert-link">browse by category</a>.
+            </div>
+            
+            <div class="card mt-5">
+                <div class="card-body p-4">
+                    <h3>Searching Tips</h3>
+                    <ul class="features-list">
+                        <li><i class="fas fa-search"></i> Try using more general terms</li>
+                        <li><i class="fas fa-search"></i> Check for spelling errors</li>
+                        <li><i class="fas fa-search"></i> Search by category (e.g., "presentation", "writing")</li>
+                        <li><i class="fas fa-search"></i> Search by use case (e.g., "image generation", "grammar")</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-light py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="mb-3">AI Tools Space</h5>
+                    <p class="text-muted">Helping students find the right AI tools for their educational needs. Our mission is to simplify AI tool discovery for academic success.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-decoration-none">Home</a></li>
+                        <li><a href="tools.html" class="text-decoration-none">All Tools</a></li>
+                        <li><a href="about.html" class="text-decoration-none">About</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="mb-3">Connect With Us</h5>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="text-dark"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-dark"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-dark"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p class="mb-0 text-muted">&copy; <span id="currentYear"></span> AI Tools Space. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        let toolsData = null;
+        let categoriesData = null;
+
+        async function loadData() {
+            try {
+                const response = await fetch('data/tools.json');
+                const data = await response.json();
+                toolsData = data.tools;
+                categoriesData = data.categories;
+                
+                // Get search query from URL
+                const urlParams = new URLSearchParams(window.location.search);
+                const query = urlParams.get('query');
+                
+                if (query) {
+                    performSearch(query);
+                    document.getElementById('navSearch').value = query;
+                } else {
+                    window.location.href = 'index.html';
+                }
+                
+                renderCategoryDropdown();
+            } catch (error) {
+                console.error('Error loading data:', error);
+            }
+        }
+
+        function renderCategoryDropdown() {
+            const container = document.getElementById('categoriesDropdownMenu');
+            if (container) {
+                container.innerHTML = categoriesData.map(category => 
+                    `<li><a class="dropdown-item" href="categories.html?id=${category.id}">${category.name}</a></li>`
+                ).join('');
+            }
+        }
+
+        function performSearch(query) {
+            const searchTerm = query.toLowerCase();
+            const results = toolsData.filter(tool => {
+                const category = categoriesData.find(c => c.id === tool.categoryId);
+                const name = tool.name.toLowerCase();
+                const categoryName = category ? category.name.toLowerCase() : '';
+                const freeDesc = tool.versions?.free?.description?.toLowerCase() || '';
+                const paidDesc = tool.versions?.paid?.description?.toLowerCase() || '';
+                const freeFeatures = (tool.versions?.free?.features || []).join(' ').toLowerCase();
+                const paidFeatures = (tool.versions?.paid?.features || []).join(' ').toLowerCase();
+                
+                return name.includes(searchTerm) || 
+                       categoryName.includes(searchTerm) ||
+                       freeDesc.includes(searchTerm) ||
+                       paidDesc.includes(searchTerm) ||
+                       freeFeatures.includes(searchTerm) ||
+                       paidFeatures.includes(searchTerm);
+            });
+
+            document.getElementById('searchTitle').textContent = `Search Results for "${query}"`;
+            
+            if (results.length === 0) {
+                document.getElementById('searchResults').style.display = 'none';
+                document.getElementById('noResults').style.display = 'block';
+            } else {
+                document.getElementById('searchResults').style.display = 'grid';
+                document.getElementById('noResults').style.display = 'none';
+                renderResults(results);
+            }
+        }
+
+        function renderResults(results) {
+            const container = document.getElementById('searchResults');
+            
+            container.innerHTML = results.map(tool => {
+                const category = categoriesData.find(c => c.id === tool.categoryId);
+                const description = tool.versions?.free?.description || tool.versions?.paid?.description || 'No description available';
+                const shortDesc = description.substring(0, 100) + '...';
+                const classes = `tool-item ${tool.hasFreeVersion ? 'free' : ''} ${tool.hasPaidVersion ? 'paid' : ''}`;
+                
+                return `
+                    <div class="col ${classes}">
+                        <div class="card tool-card h-100">
+                            ${tool.hasFreeVersion ? '<div class="tool-badge"><span class="badge bg-success">Free Version</span></div>' : ''}
+                            <div class="card-body">
+                                <h5 class="card-title"><strong>${tool.name}</strong></h5>
+                                <span class="badge bg-primary mb-2">${category ? category.name : 'Uncategorized'}</span>
+                                <p class="card-text">${shortDesc}</p>
+                                <div class="d-flex justify-content-between align-items-center mt-3">
+                                    <a href="tools.html?id=${tool.id}" class="btn btn-outline-primary">Learn More</a>
+                                    <a href="${tool.url}" target="_blank" class="btn btn-sm btn-link" data-bs-toggle="tooltip" data-bs-placement="top" title="Visit Website" style="color: var(--neon-blue);">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            loadData();
+        });
+    </script>
+</body>
+</html>
+
